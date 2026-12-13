@@ -15,7 +15,7 @@ def simulate_normal(n_samples: int, rng: np.random.Generator) -> np.ndarray:
     states[0] = 0
     for index in range(1, n_samples):
         states[index] = rng.choice(3, p=transition[states[index - 1]])
-    means = np.array([[0.30,  sixty if False else 60.0, 5.0],
+    means = np.array([[0.30, 60.0, 5.0],
                       [0.48, 68.0, 4.6],
                       [0.38, 64.0, 5.4]])
     scales = np.array([[0.045, 1.8, 0.18], [0.055, 2.0, 0.20], [0.050, 1.6, 0.17]])
